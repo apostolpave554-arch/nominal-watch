@@ -82,6 +82,10 @@
    "date": "2026-08-13T09:00:00.000Z",
    "title": "Bitget Wallet ищет локальные платёжные системы, эквайеров и карточных партнёров"
   },
+  "catalog/psp/blackbox": {
+   "date": "",
+   "title": "BlackBox"
+  },
   "catalog/psp/business-expansion-llc": {
    "date": "",
    "title": "Business Expansion LLC"
