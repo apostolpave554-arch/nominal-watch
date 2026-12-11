@@ -154,6 +154,10 @@
    "date": "2026-10-16T15:55:11.749Z",
    "title": "Jupiter: условия работы"
   },
+  "catalog/psp/looking-for-merchants-psp-aggregators-traffic-partners": {
+   "date": "2026-12-10T12:37:59.605Z",
+   "title": "Ищем мерчантов, агрегаторы PSP и партнеров по трафику"
+  },
   "catalog/psp/loopex-terms": {
    "date": "2026-10-16T15:55:12.082Z",
    "title": "LOOPEX: условия работы"
@@ -273,6 +277,10 @@
   "catalog/psp/timipay": {
    "date": "",
    "title": "TimiPay"
+  },
+  "catalog/psp/trapay": {
+   "date": "",
+   "title": "TRAPAY"
   },
   "catalog/psp/trustee": {
    "date": "",
