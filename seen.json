@@ -142,6 +142,10 @@
    "date": "2026-10-30T19:26:09.033Z",
    "title": "Ищем мерчантов по Аргентине"
   },
+  "catalog/psp/ischem-psp-i-platezhnyh-partnerov-dlya-integratsii-v-paystar-direct-connect": {
+   "date": "2026-11-03T14:38:15.891Z",
+   "title": "Ищем PSP и платёжных партнёров для интеграции в PayStar Direct Connect"
+  },
   "catalog/psp/jeton-wallet": {
    "date": "",
    "title": "Jeton Wallet"
@@ -233,6 +237,10 @@
   "catalog/psp/paystar": {
    "date": "",
    "title": "PayStar"
+  },
+  "catalog/psp/paystar-direct-connect-edinyy-api-dlya-podklyucheniya-platezhnyh-provayderov": {
+   "date": "2026-11-03T14:46:48.830Z",
+   "title": "PayStar Direct Connect — единый API для подключения платёжных провайдеров"
   },
   "catalog/psp/payu": {
    "date": "",
